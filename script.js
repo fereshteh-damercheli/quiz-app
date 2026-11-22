@@ -51,6 +51,7 @@ function showQuestion() {
                 if (btn.dataset.correct === "true") {
                     btn.classList.add("correct");
                 }
+                btn.disabled=true;
             })
             setTimeout(() => {
                 current++;
