@@ -16,9 +16,11 @@
 }
 
 @font-face {
-    font-family: 'text';
-    src: url('./fonts/Hey Comic.ttf')
-}@font-face {
+    font-family: 'open sans';
+    src: url('fonts/open sanse/OpenSans-Regular.ttf');
+}
+
+@font-face {
     font-family: 'sanse-serif';
     src: url('./fonts/Sanseriffic.otf')
 }
@@ -36,7 +38,7 @@ body {
 
 section.container {
     width: 100%;
-    height: 70vh;
+    height: 80vh;
     max-width: 600px;
     border: 1px solid whitesmoke;
     background: var(--sand);
@@ -45,8 +47,8 @@ section.container {
 }
 
 .active {
-    opacity: 1 !important;
     transition: 1s ease;
+
 
 }
 
@@ -56,15 +58,19 @@ section.container {
     width: 100%;
     height: 100%;
     background-color: rgba(255, 255, 255, 0.1);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: space-evenly;
+    display: none;
     transition: 1s ease;
     position: absolute;
     left: 0;
     top: 0;
     z-index: 3;
+}
+
+.start-screen.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
 }
 
 h1 {
@@ -77,7 +83,7 @@ h1 {
 div.start-screen > p {
     padding: 0 2rem;
     box-sizing: border-box;
-    font-family: text, serif;
+    font-family: "open sans", serif;
 }
 
 .start-btn {
@@ -85,7 +91,7 @@ div.start-screen > p {
     height: 3rem;
     border-radius: 15px;
     border: none;
-    font-family: text, serif;
+    font-family: "open sans", serif;
     font-size: 1.2rem;
     background-color: var(--bronze-spice);
     text-transform: capitalize;
@@ -97,20 +103,22 @@ div.start-screen > p {
 .quiz-screen {
     width: 100%;
     height: 100%;
-    opacity: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+    display: none;
     position: absolute;
     top: 0;
     left: 0;
     z-index: 2;
 }
+.quiz-screen.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
 
 div.info {
-    width: 100%;
-    height: 20px;
+    width: 90%;
+    height: 5vh;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -118,42 +126,56 @@ div.info {
     padding: 0 1rem;
     box-sizing: border-box;
     font-size: 0.9rem;
-    font-family:text;
+    font-family: "open sans", serif;
+    margin-bottom: 10px;
 }
-p.question{
-    font-family:sanse-serif, serif;
-    height:10vh;
+
+p.question {
+    font-family: "open sans", serif;
+    height: 15vh;
     width: 100%;
     text-align: center;
-    line-height:10vh;
+    line-height: 10vh;
     font-size: 1.5rem;
 }
-div.answer{
-    font-family:sanse-serif, serif;
-    height:50vh;
+
+div.answer {
+    height: 50vh;
     width: 80%;
     font-size: 1.2rem;
-    padding:0.8rem 2rem;
+    padding: 0.8rem 2rem;
     border-radius: 15px;
-    background-color: rgba(255,255,255,0.1);
+    background-color: rgba(0, 0, 0, 0.1);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
     box-sizing: border-box;
 }
-.answer-btn{
-    font-family:sanse-serif, serif;
-    height:8vh;
+
+.answer-btn {
+    font-family: "open sans", serif;
+    height: 8vh;
     width: 80%;
-    border:1px solid whitesmoke;
+    border: 1px solid whitesmoke;
     box-sizing: border-box;
     font-size: 1.2rem;
-    padding:0.8rem 2rem;
+    padding: 0.8rem 2rem;
     border-radius: 15px;
-    background-color: rgba(255,255,255,0.1);
+    background-color: rgba(255, 255, 255, 0.1);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+.correct{
+    background-color: rgba(13,47,0,0.5);
+    color: whitesmoke;
+transition: 0.5s ease;
+
+}
+.wrong{
+    background-color:rgba(94,0,0,0.5);
+    color: whitesmoke;
+    transition: 0.5s ease;
 }
