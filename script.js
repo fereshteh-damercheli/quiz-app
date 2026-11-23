@@ -5,6 +5,7 @@ const questionBox = document.getElementById("question");
 const answerBox = document.getElementById("answer");
 let scoreCounter = document.getElementById("score-info");
 let questionCounter = document.getElementById("question-info");
+let progressBar = document.getElementById("progress-bar");
 
 startBtn.addEventListener("click", () => {
     startBtn.style.backgroundColor = "#c15e11";
@@ -51,6 +52,9 @@ function showQuestion() {
     answerBox.innerHTML = "";
     questionCounter.getElementsByTagName("span")[0].textContent = current+1;
     questionCounter.getElementsByTagName("span")[1].textContent = quiz.length;
+    let progress=(current+1)/quiz.length*100;
+    // progress=Math.round(progress);
+    progressBar.style.width= progress+"%";
     item.answer.forEach((answer, index) => {
         const button = document.createElement("button");
         button.textContent = answer.text;
