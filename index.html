@@ -10,16 +10,18 @@
     <title>QuiZ</title>
 </head>
 <body>
-<section class="container">
-<!--    make a welcome screen to start quiz-->
+<section class="container"
+>
+    <!--    make a welcome screen to start quiz-->
     <div class="start-screen active" id="start-screen">
-<h1>welcome</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad, alias aut debitis dolore dolorem eaque eligendi enim facere facilis fugiat in iste magnam maxime minima omnis, quis tempora! Id, qui.</p>
+        <h1>welcome</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad, alias aut debitis dolore dolorem eaque eligendi
+            enim facere facilis fugiat in iste magnam maxime minima omnis, quis tempora! Id, qui.</p>
         <button class="start-btn" id="start-btn">let's go</button>
     </div>
-<!--    end of make start screen-->
+    <!--    end of make start screen-->
 
-<!--start build quiz pages-->
+    <!--start build quiz pages-->
     <div class="quiz-screen" id="quiz-screen">
         <p class="question" id="question"></p>
         <div class="info">
@@ -35,8 +37,13 @@
 
 
     </div>
-<!--    end of quiz page building-->
-    <div class="result-screen" id="result-screen"></div>
+    <!--    end of quiz page building-->
+    <div class="result-screen" id="result-screen">
+        <h1>congratulations</h1>
+        <p class="result" id="result"></p>
+        <button class="restart" id="restart">try again</button>
+
+    </div>
 </section>
 </body>
 </html>

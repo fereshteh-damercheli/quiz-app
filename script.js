@@ -6,6 +6,9 @@ const answerBox = document.getElementById("answer");
 let scoreCounter = document.getElementById("score-info");
 let questionCounter = document.getElementById("question-info");
 let progressBar = document.getElementById("progress-bar");
+let resultScreen = document.getElementById("result-screen");
+let resultText = document.getElementById("result");
+let restartBtn = document.getElementById("restart");
 
 startBtn.addEventListener("click", () => {
     startBtn.style.backgroundColor = "#c15e11";
@@ -50,11 +53,11 @@ function showQuestion() {
 
     questionBox.textContent = item.question;
     answerBox.innerHTML = "";
-    questionCounter.getElementsByTagName("span")[0].textContent = current+1;
+    questionCounter.getElementsByTagName("span")[0].textContent = current + 1;
     questionCounter.getElementsByTagName("span")[1].textContent = quiz.length;
-    let progress=(current+1)/quiz.length*100;
+    let progress = (current + 1) / quiz.length * 100;
     // progress=Math.round(progress);
-    progressBar.style.width= progress+"%";
+    progressBar.style.width = progress + "%";
     item.answer.forEach((answer, index) => {
         const button = document.createElement("button");
         button.textContent = answer.text;
@@ -64,7 +67,7 @@ function showQuestion() {
         button.addEventListener("click", () => {
             if (!answer.correct) {
                 button.classList.add("wrong");
-            }else{
+            } else {
                 score++;
                 scoreCounter.getElementsByTagName("span")[0].innerText = score;
             }
@@ -77,12 +80,36 @@ function showQuestion() {
             })
             setTimeout(() => {
                 current++;
-                showQuestion();
+                if (current < quiz.length) {
+                    showQuestion();
+                } else {
+                    showResult()
+                }
             }, 1000)
+
+
         })
 
     })
 }
 
+
 showQuestion();
+function showResult (){
+    quizScreen.classList.remove("active");
+    resultScreen.classList.add("active");
+resultText.textContent = `your score is ${score}`;
+    restartBtn.addEventListener('click', () => {
+        current=0;
+        score = 0;
+        restartBtn.style.backgroundColor = "#c15e11";
+        resultScreen.style.display = "none";
+        resultScreen.classList.remove("active");
+        quizScreen.classList.add("active");
+        showQuestion();
+    })
+
+}
+
+
 
