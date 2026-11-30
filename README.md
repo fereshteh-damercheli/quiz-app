@@ -5,6 +5,7 @@ Answer multiple-choice questions, get instant feedback, track your score and pro
 *Built as a learning project to practice DOM manipulation, events and state handling in JavaScript.*
 
 **Features**
+
 .Start screen, quiz screen and result screen
 .Multiple-choice questions loaded from a JavaScript array
 .Instant feedback: the clicked answer turns green (correct) or red (wrong)
