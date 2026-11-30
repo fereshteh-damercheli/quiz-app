@@ -6,17 +6,28 @@ Answer multiple-choice questions, get instant feedback, track your score and pro
 
 **Features**
 
-.Start screen, quiz screen and result screen
-.Multiple-choice questions loaded from a JavaScript array
-.Instant feedback: the clicked answer turns green (correct) or red (wrong)
-.The correct answer is always revealed after you click
-.Answer buttons are locked after the first click (no double answering)
-.Automatic move to the next question after a short delay
-.Live score counter
-.Question counter ("Question 2 of 5")
-.Animated progress bar
-.Final result screen with your score
-.Try again button to restart the quiz
+*Start screen, quiz screen and result screen
+
+*Multiple-choice questions loaded from a JavaScript array 
+
+*Instant feedback: the clicked answer turns green (correct) or red (wrong)
+
+*The correct answer is always revealed after you click
+
+*Answer buttons are locked after the first click (no double answering)
+
+*Automatic move to the next question after a short delay
+
+*Live score counter
+
+*Question counter ("Question 2 of 5")
+
+*Animated progress bar
+
+*Final result screen with your score
+
+*Try again button to restart the quiz
+
 
 *No frameworks and no libraries. Everything runs in the browser.*
 
