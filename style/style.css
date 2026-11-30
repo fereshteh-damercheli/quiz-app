@@ -209,7 +209,12 @@ div.progress-bar{
     transition: 1s ease-out;
 }
 
-p.result{
+p.result , p.quality{
     font-family: "open sans", serif;
     font-weight: bold;
+    padding:0 4rem 0.5rem;
+    box-sizing: border-box;
+    white-space: pre-line;
+    text-align: center;
+    line-height: 30px;
 }
