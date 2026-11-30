@@ -12,17 +12,17 @@
 
 @font-face {
     font-family: 'header';
-    src: url('./fonts/headers.ttf');
+    src: url('../fonts/headers.ttf');
 }
 
 @font-face {
     font-family: 'open sans';
-    src: url('fonts/open sanse/OpenSans-Regular.ttf');
+    src: url('../fonts/open sanse/OpenSans-Regular.ttf');
 }
 
 @font-face {
     font-family: 'sanse-serif';
-    src: url('./fonts/Sanseriffic.otf')
+    src: url('../fonts/Sanseriffic.otf')
 }
 
 body {
