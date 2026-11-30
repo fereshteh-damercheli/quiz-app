@@ -32,15 +32,16 @@ Try again button to restart the quiz
 *No frameworks and no libraries. Everything runs in the browser.*
 
 **How It Works**
--Questions are stored in an array of objects. Each question has a text and a list of answers, and each answer has a correct flag.
 
--showQuestion() renders the current question, creates the answer buttons, and updates the question counter and progress bar.
+- Questions are stored in an array of objects. Each question has a text and a list of answers, and each answer has a correct flag.
 
--When an answer is clicked, the quiz checks answer.correct, updates the score, colors the buttons, and disables all answers.
+- showQuestion() renders the current question, creates the answer buttons, and updates the question counter and progress bar.
 
--After a short delay (setTimeout), the quiz either shows the next question or the result screen.
+- When an answer is clicked, the quiz checks answer.correct, updates the score, colors the buttons, and disables all answers.
 
--Screens are switched by toggling the active class. CSS controls what is visible (display: none by default, display: flex when active).
+- After a short delay (setTimeout), the quiz either shows the next question or the result screen.
+
+- Screens are switched by toggling the active class. CSS controls what is visible (display: none by default, display: flex when active).
 
 **Author**
 
